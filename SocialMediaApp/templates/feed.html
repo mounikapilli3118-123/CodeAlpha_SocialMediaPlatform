@@ -1,0 +1,11 @@
+<h2>Users Feed</h2>
+
+{% for user in users %}
+    <p>
+        {{ user.username }}
+        <a href="{{ url_for('profile', user_id=user.id) }}">View Profile</a>
+    </p>
+{% endfor %}
+
+<br>
+<a href="{{ url_for('logout') }}">Logout</a>
